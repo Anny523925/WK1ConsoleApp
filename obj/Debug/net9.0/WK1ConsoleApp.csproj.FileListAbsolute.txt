@@ -1,0 +1,14 @@
+C:\Users\yuyan\wk1\WK1ConsoleApp\bin\Debug\net9.0\WK1ConsoleApp.exe
+C:\Users\yuyan\wk1\WK1ConsoleApp\bin\Debug\net9.0\WK1ConsoleApp.deps.json
+C:\Users\yuyan\wk1\WK1ConsoleApp\bin\Debug\net9.0\WK1ConsoleApp.runtimeconfig.json
+C:\Users\yuyan\wk1\WK1ConsoleApp\bin\Debug\net9.0\WK1ConsoleApp.dll
+C:\Users\yuyan\wk1\WK1ConsoleApp\bin\Debug\net9.0\WK1ConsoleApp.pdb
+C:\Users\yuyan\wk1\WK1ConsoleApp\obj\Debug\net9.0\WK1ConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yuyan\wk1\WK1ConsoleApp\obj\Debug\net9.0\WK1ConsoleApp.AssemblyInfoInputs.cache
+C:\Users\yuyan\wk1\WK1ConsoleApp\obj\Debug\net9.0\WK1ConsoleApp.AssemblyInfo.cs
+C:\Users\yuyan\wk1\WK1ConsoleApp\obj\Debug\net9.0\WK1ConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\yuyan\wk1\WK1ConsoleApp\obj\Debug\net9.0\WK1ConsoleApp.dll
+C:\Users\yuyan\wk1\WK1ConsoleApp\obj\Debug\net9.0\refint\WK1ConsoleApp.dll
+C:\Users\yuyan\wk1\WK1ConsoleApp\obj\Debug\net9.0\WK1ConsoleApp.pdb
+C:\Users\yuyan\wk1\WK1ConsoleApp\obj\Debug\net9.0\WK1ConsoleApp.genruntimeconfig.cache
+C:\Users\yuyan\wk1\WK1ConsoleApp\obj\Debug\net9.0\ref\WK1ConsoleApp.dll
